@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FF Sensi Pro Hub</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#0f0f0f;
+color:white;
+}
+
+header{
+text-align:center;
+padding:40px;
+background:linear-gradient(90deg,#ff4d00,#ff0000);
+}
+
+header h1{
+font-size:40px;
+}
+
+.container{
+width:90%;
+margin:auto;
+padding:30px 0;
+}
+
+.card{
+background:#1a1a1a;
+padding:20px;
+margin:20px 0;
+border-radius:15px;
+box-shadow:0 0 15px rgba(255,0,0,0.3);
+}
+
+select,input{
+width:100%;
+padding:12px;
+margin-top:10px;
+border:none;
+border-radius:8px;
+}
+
+button{
+padding:12px 25px;
+background:red;
+color:white;
+border:none;
+border-radius:8px;
+cursor:pointer;
+margin-top:15px;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.plan{
+background:#1a1a1a;
+padding:25px;
+border-radius:15px;
+text-align:center;
+}
+
+.plan h2{
+margin-bottom:10px;
+}
+
+.price{
+font-size:35px;
+color:#ff3c00;
+margin:10px 0;
+}
+
+ul{
+padding-left:20px;
+}
+
+.tip{
+margin:10px 0;
+}
+
+footer{
+text-align:center;
+padding:30px;
+background:#111;
+margin-top:40px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>🔥 FF SENSI PRO HUB 🔥</h1>
+<p>Best Sensitivity For Every Device</p>
+</header>
+
+<div class="container">
+
+<div class="card">
+<h2>Select Your Device</h2>
+
+<select id="device">
+<option>Android Low End</option>
+<option>Android Mid Range</option>
+<option>Android Flagship</option>
+<option>iPhone</option>
+<option>iPad</option>
+<option>Samsung Tablet</option>
+<option>Gaming Phone</option>
+<option>Custom Device</option>
+</select>
+
+<button onclick="generate()">Generate Sensi</button>
+
+<h3 id="result" style="margin-top:20px;"></h3>
+</div>
+
+<div class="card">
+<h2>🔥 Recommended Fire Button Sizes</h2>
+
+<ul>
+<li>One Tap Players → 48% - 55%</li>
+<li>Drag Headshot Players → 58% - 70%</li>
+<li>Tablet Players → 65% - 80%</li>
+<li>Claw Players → 45% - 55%</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>⚡ FPS Enhance Settings</h2>
+
+<ul>
+<li>Graphics: Smooth</li>
+<li>High FPS: ON</li>
+<li>Shadow: OFF</li>
+<li>Anti-Aliasing: OFF</li>
+<li>Clear Background Apps</li>
+<li>Enable Game Mode</li>
+<li>Use 90Hz/120Hz Refresh Rate if available</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>🚀 Advanced Free Fire Tips & Tricks</h2>
+
+<div class="tip">⚡ Use drag headshot technique.</div>
+<div class="tip">⚡ Master zig-zag movement.</div>
+<div class="tip">⚡ Always keep crosshair at head level.</div>
+<div class="tip">⚡ Use jump + drag for close fights.</div>
+<div class="tip">⚡ Practice in training ground daily.</div>
+<div class="tip">⚡ Learn quick weapon switching.</div>
+<div class="tip">⚡ Improve aim before changing sensi frequently.</div>
+</div>
+
+<h1 style="text-align:center;margin:40px 0;">💎 Premium Plans</h1>
+
+<div class="grid">
+
+<div class="plan">
+<h2>Beginner</h2>
+<div class="price">₹99</div>
+<p>Basic Sensitivity</p>
+<p>Fire Button Setup</p>
+<p>FPS Guide</p>
+<button>Buy Now</button>
+</div>
+
+<div class="plan">
+<h2>Intermediate</h2>
+<div class="price">₹199</div>
+<p>Advanced Sensitivity</p>
+<p>HUD Setup</p>
+<p>Training Routine</p>
+<p>Priority Support</p>
+<button>Buy Now</button>
+</div>
+
+<div class="plan">
+<h2>Advanced</h2>
+<div class="price">₹499</div>
+<p>Pro Level Settings</p>
+<p>Custom HUD</p>
+<p>Aim Training Guide</p>
+<p>VIP Support</p>
+<p>Exclusive Tips</p>
+<button>Buy Now</button>
+</div>
+
+</div>
+
+<div class="card">
+<h2>💳 Payment Section</h2>
+
+<p>Add your payment link below:</p>
+
+<input type="text"
+placeholder="Paste Razorpay / UPI / Paytm Payment Link">
+
+<button>Save Payment Method</button>
+
+</div>
+
+</div>
+
+<footer>
+© 2026 FF Sensi Pro Hub | All Rights Reserved
+</footer>
+
+<script>
+
+function generate(){
+
+let device=document.getElementById("device").value;
+
+let sensi=`
+General: 100<br>
+Red Dot: 95<br>
+2x Scope: 85<br>
+4x Scope: 75<br>
+AWM: 50<br>
+Free Look: 80
+`;
+
+document.getElementById("result").innerHTML=sensi;
+
+}
+
+</script>
+
+</body>
+</html>
